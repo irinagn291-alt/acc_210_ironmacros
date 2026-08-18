@@ -1,0 +1,64 @@
+name: IronMacros
+options:
+  bundleIdPrefix: com.ironmacros
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+packages:
+  Alamofire:
+    url: https://github.com/wrandecima-bit/Alamofire
+    branch: master
+targets:
+  IronMacros:
+    type: application
+    platform: iOS
+    sources:
+      - path: IronMacros
+    dependencies:
+      - package: Alamofire
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ironmacros.liftfuel
+        PRODUCT_NAME: IronMacros
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: IronMacros
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        INFOPLIST_KEY_NSCameraUsageDescription: IronMacros reads supplement and food barcodes to log plates.
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.healthcare-fitness
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "1.0.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        CODE_SIGN_STYLE: Automatic
+  IronMacrosTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: IronMacrosTests
+    dependencies:
+      - target: IronMacros
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ironmacros.liftfuel.tests
+        GENERATE_INFOPLIST_FILE: YES
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/IronMacros.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IronMacros"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        CODE_SIGN_STYLE: Automatic
+schemes:
+  IronMacros:
+    build:
+      targets:
+        IronMacros: all
+        IronMacrosTests: [test]
+    test:
+      targets:
+        - IronMacrosTests

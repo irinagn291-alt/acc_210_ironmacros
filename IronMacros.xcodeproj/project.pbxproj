@@ -1,0 +1,564 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04C1A220BE16907BB00C5EDC /* CatalogAndAssign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 146589C23BA01F51AA7C3D9E /* CatalogAndAssign.swift */; };
+		0BCCF5269590CFA6F7DA1938 /* IronFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0D7C57D56CD0CE2BD49932 /* IronFactory.swift */; };
+		1BC36D48C83D5B45248900F3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0ACD81F4F43F61A2A7A35BDB /* Assets.xcassets */; };
+		26E0CD04D870EC4081E1DE51 /* IronEntities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6044071BB1D6465E7E59B147 /* IronEntities.swift */; };
+		29796A0930E98A38034C9FD6 /* LogPlateUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C910B1CD755AC73EC32D78ED /* LogPlateUseCaseTests.swift */; };
+		42CB382F997C2CD2E6E586AB /* IronPersistentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 580D4EEDF001FCB0DF98E111 /* IronPersistentStore.swift */; };
+		44811840DC54CA0E63064D38 /* FakePlateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011C05E820EAB09B989B467A /* FakePlateRepository.swift */; };
+		4B9CEB165049401FF704B859 /* OpenCatalogGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1687D94A69871E84FC0BE19 /* OpenCatalogGateway.swift */; };
+		57CE489E64929CC8615EB942 /* DrillOnboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A02FFF9CA4B8D81FC33473B1 /* DrillOnboarding.swift */; };
+		61493C3BE09A030B7D3553A5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CAAB0E9A4AE39ECEAF5A16E0 /* PrivacyInfo.xcprivacy */; };
+		715073D892758DFF6C6B1966 /* IronUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0647F1AE0041F4DD4BBABC3 /* IronUseCases.swift */; };
+		785BEA5325A934ECB9EF783B /* ForgeScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = C661C9118C80C59994730DDD /* ForgeScreens.swift */; };
+		B551DFC6DC873A86D50118C6 /* IronCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11FBC3436E67AC78C2304224 /* IronCoordinator.swift */; };
+		CC11C0F1600001C0DEF00002 /* ForgeLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC11C0F1600001C0DEF00001 /* ForgeLink.swift */; };
+		CC11DE1E6A7EF001C0DE0002 /* ForgeLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC11DE1E6A7EF001C0DE0001 /* ForgeLaunch.swift */; };
+		CC11EA7EC0F16001C0DE0002 /* ForgeGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC11EA7EC0F16001C0DE0001 /* ForgeGate.swift */; };
+		CC11F0A0E0001C0DEF00001 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = CC11A1A00F1E0001C0DE0002 /* Alamofire */; };
+		EB335C684854DFD09CD95E9F /* RackCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 801E84212B1102EF785D20C1 /* RackCamera.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1CBCDC6B3F7B0E17E3878C23 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C4764EAE562D8CC2B653868F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6E255B983267B912B668A60;
+			remoteInfo = IronMacros;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		011C05E820EAB09B989B467A /* FakePlateRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakePlateRepository.swift; sourceTree = "<group>"; };
+		0ACD81F4F43F61A2A7A35BDB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		11FBC3436E67AC78C2304224 /* IronCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IronCoordinator.swift; sourceTree = "<group>"; };
+		146589C23BA01F51AA7C3D9E /* CatalogAndAssign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogAndAssign.swift; sourceTree = "<group>"; };
+		186CF6E7EA4E6D9501845CB0 /* IronMacros.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IronMacros.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57AE1B149BCBB76A2317A1CF /* IronMacrosTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = IronMacrosTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		580D4EEDF001FCB0DF98E111 /* IronPersistentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IronPersistentStore.swift; sourceTree = "<group>"; };
+		6044071BB1D6465E7E59B147 /* IronEntities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IronEntities.swift; sourceTree = "<group>"; };
+		801E84212B1102EF785D20C1 /* RackCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackCamera.swift; sourceTree = "<group>"; };
+		A02FFF9CA4B8D81FC33473B1 /* DrillOnboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillOnboarding.swift; sourceTree = "<group>"; };
+		A0647F1AE0041F4DD4BBABC3 /* IronUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IronUseCases.swift; sourceTree = "<group>"; };
+		C661C9118C80C59994730DDD /* ForgeScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgeScreens.swift; sourceTree = "<group>"; };
+		C910B1CD755AC73EC32D78ED /* LogPlateUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogPlateUseCaseTests.swift; sourceTree = "<group>"; };
+		CAAB0E9A4AE39ECEAF5A16E0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CC11C0F1600001C0DEF00001 /* ForgeLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgeLink.swift; sourceTree = "<group>"; };
+		CC11DE1E6A7EF001C0DE0001 /* ForgeLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgeLaunch.swift; sourceTree = "<group>"; };
+		CC11EA7EC0F16001C0DE0001 /* ForgeGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgeGate.swift; sourceTree = "<group>"; };
+		CD0D7C57D56CD0CE2BD49932 /* IronFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IronFactory.swift; sourceTree = "<group>"; };
+		E1687D94A69871E84FC0BE19 /* OpenCatalogGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenCatalogGateway.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC11F0A0E0001C0DEF00002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC11F0A0E0001C0DEF00001 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06DE00A7F3E350C4E1705B7E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				186CF6E7EA4E6D9501845CB0 /* IronMacros.app */,
+				57AE1B149BCBB76A2317A1CF /* IronMacrosTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		21A3C7925581632E39277E17 /* Composition */ = {
+			isa = PBXGroup;
+			children = (
+				CD0D7C57D56CD0CE2BD49932 /* IronFactory.swift */,
+			);
+			path = Composition;
+			sourceTree = "<group>";
+		};
+		25CEEA792ADC0E1D527E6B5F /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				146589C23BA01F51AA7C3D9E /* CatalogAndAssign.swift */,
+				A02FFF9CA4B8D81FC33473B1 /* DrillOnboarding.swift */,
+				C661C9118C80C59994730DDD /* ForgeScreens.swift */,
+				11FBC3436E67AC78C2304224 /* IronCoordinator.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		3E6DE359D4BE51EC52B52676 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				580D4EEDF001FCB0DF98E111 /* IronPersistentStore.swift */,
+				E1687D94A69871E84FC0BE19 /* OpenCatalogGateway.swift */,
+				801E84212B1102EF785D20C1 /* RackCamera.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		661E1B22067F4BCA14001091 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				6044071BB1D6465E7E59B147 /* IronEntities.swift */,
+				A0647F1AE0041F4DD4BBABC3 /* IronUseCases.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		6F6D6162A777EFCED3BB30B2 /* IronMacrosTests */ = {
+			isa = PBXGroup;
+			children = (
+				011C05E820EAB09B989B467A /* FakePlateRepository.swift */,
+				C910B1CD755AC73EC32D78ED /* LogPlateUseCaseTests.swift */,
+			);
+			path = IronMacrosTests;
+			sourceTree = "<group>";
+		};
+		94922A78C7AF5B970957670F = {
+			isa = PBXGroup;
+			children = (
+				FCDBEB9598EB01A7F7078F5E /* IronMacros */,
+				6F6D6162A777EFCED3BB30B2 /* IronMacrosTests */,
+				06DE00A7F3E350C4E1705B7E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FCDBEB9598EB01A7F7078F5E /* IronMacros */ = {
+			isa = PBXGroup;
+			children = (
+				0ACD81F4F43F61A2A7A35BDB /* Assets.xcassets */,
+				CAAB0E9A4AE39ECEAF5A16E0 /* PrivacyInfo.xcprivacy */,
+				CC11DE1E6A7EF001C0DE0001 /* ForgeLaunch.swift */,
+				CC11C0F1600001C0DEF00001 /* ForgeLink.swift */,
+				CC11EA7EC0F16001C0DE0001 /* ForgeGate.swift */,
+				21A3C7925581632E39277E17 /* Composition */,
+				661E1B22067F4BCA14001091 /* Domain */,
+				3E6DE359D4BE51EC52B52676 /* Infrastructure */,
+				25CEEA792ADC0E1D527E6B5F /* Presentation */,
+			);
+			path = IronMacros;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D7C87E70F3D1BFC3CF4CD43B /* IronMacrosTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 645D0961EB12FCE6698AC967 /* Build configuration list for PBXNativeTarget "IronMacrosTests" */;
+			buildPhases = (
+				F94871CED3BBF3FCC9350EF3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				82BD4828B9FA9BBB1DF32F5B /* PBXTargetDependency */,
+			);
+			name = IronMacrosTests;
+			packageProductDependencies = (
+			);
+			productName = IronMacrosTests;
+			productReference = 57AE1B149BCBB76A2317A1CF /* IronMacrosTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F6E255B983267B912B668A60 /* IronMacros */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 993EF43CD330EF800D1DE756 /* Build configuration list for PBXNativeTarget "IronMacros" */;
+			buildPhases = (
+				D62D7B5AFC6DD93787F562CB /* Sources */,
+				CC11F0A0E0001C0DEF00002 /* Frameworks */,
+				8CA6DC1248832F7FC4743A57 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IronMacros;
+			packageProductDependencies = (
+				CC11A1A00F1E0001C0DE0002 /* Alamofire */,
+			);
+			productName = IronMacros;
+			productReference = 186CF6E7EA4E6D9501845CB0 /* IronMacros.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C4764EAE562D8CC2B653868F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D7C87E70F3D1BFC3CF4CD43B = {
+						ProvisioningStyle = Automatic;
+					};
+					F6E255B983267B912B668A60 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F8CA740DCD3AA2AD2686B89E /* Build configuration list for PBXProject "IronMacros" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 94922A78C7AF5B970957670F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CC11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 06DE00A7F3E350C4E1705B7E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6E255B983267B912B668A60 /* IronMacros */,
+				D7C87E70F3D1BFC3CF4CD43B /* IronMacrosTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8CA6DC1248832F7FC4743A57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BC36D48C83D5B45248900F3 /* Assets.xcassets in Resources */,
+				61493C3BE09A030B7D3553A5 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D62D7B5AFC6DD93787F562CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC11DE1E6A7EF001C0DE0002 /* ForgeLaunch.swift in Sources */,
+				CC11C0F1600001C0DEF00002 /* ForgeLink.swift in Sources */,
+				CC11EA7EC0F16001C0DE0002 /* ForgeGate.swift in Sources */,
+				04C1A220BE16907BB00C5EDC /* CatalogAndAssign.swift in Sources */,
+				57CE489E64929CC8615EB942 /* DrillOnboarding.swift in Sources */,
+				785BEA5325A934ECB9EF783B /* ForgeScreens.swift in Sources */,
+				B551DFC6DC873A86D50118C6 /* IronCoordinator.swift in Sources */,
+				26E0CD04D870EC4081E1DE51 /* IronEntities.swift in Sources */,
+				0BCCF5269590CFA6F7DA1938 /* IronFactory.swift in Sources */,
+				42CB382F997C2CD2E6E586AB /* IronPersistentStore.swift in Sources */,
+				715073D892758DFF6C6B1966 /* IronUseCases.swift in Sources */,
+				4B9CEB165049401FF704B859 /* OpenCatalogGateway.swift in Sources */,
+				EB335C684854DFD09CD95E9F /* RackCamera.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F94871CED3BBF3FCC9350EF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44811840DC54CA0E63064D38 /* FakePlateRepository.swift in Sources */,
+				29796A0930E98A38034C9FD6 /* LogPlateUseCaseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		82BD4828B9FA9BBB1DF32F5B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6E255B983267B912B668A60 /* IronMacros */;
+			targetProxy = 1CBCDC6B3F7B0E17E3878C23 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		047D8B916904CAA3F1B45BD8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ironmacros.liftfuel.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IronMacros.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IronMacros";
+			};
+			name = Release;
+		};
+		203538D93AA19F9B41A46B29 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		52CDC03F9BE1F35FAD1AFE81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ironmacros.liftfuel.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IronMacros.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IronMacros";
+			};
+			name = Debug;
+		};
+		82F2152D0A36FB17F6BBFB51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IronMacros;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "IronMacros reads supplement and food barcodes to log plates.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ironmacros.liftfuel;
+				PRODUCT_NAME = IronMacros;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		83C28361318E7E9474EB454D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = IronMacros;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "IronMacros reads supplement and food barcodes to log plates.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ironmacros.liftfuel;
+				PRODUCT_NAME = IronMacros;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9E8FDD0D62CB0A9AE95C996D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		645D0961EB12FCE6698AC967 /* Build configuration list for PBXNativeTarget "IronMacrosTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52CDC03F9BE1F35FAD1AFE81 /* Debug */,
+				047D8B916904CAA3F1B45BD8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		993EF43CD330EF800D1DE756 /* Build configuration list for PBXNativeTarget "IronMacros" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82F2152D0A36FB17F6BBFB51 /* Debug */,
+				83C28361318E7E9474EB454D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F8CA740DCD3AA2AD2686B89E /* Build configuration list for PBXProject "IronMacros" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E8FDD0D62CB0A9AE95C996D /* Debug */,
+				203538D93AA19F9B41A46B29 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CC11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/wrandecima-bit/Alamofire";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CC11A1A00F1E0001C0DE0002 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC11A1A00F1E0001C0DE0001 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C4764EAE562D8CC2B653868F /* Project object */;
+}
