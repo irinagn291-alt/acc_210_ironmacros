@@ -130,7 +130,7 @@ final class RackFlashSink: NSObject, AVCapturePhotoCaptureDelegate, @unchecked S
                     if let payload { self?.hit?(payload) } else { self?.miss?("NO CODE IN FRAME") }
                 }
             }
-            req.symbologies = [.ean13, .ean8, .upce, .code128]
+            req.symbologies = [.ean13, .ean8, .upce, .code128, .qr]
             try? VNImageRequestHandler(cgImage: cg, orientation: .up).perform([req])
         }
     }
