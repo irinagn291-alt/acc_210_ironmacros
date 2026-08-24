@@ -81,7 +81,7 @@ struct CatalogSearchView: View {
                     Image("EmptyRack").resizable().scaledToFit().padding(48)
                     Text("NO HITS").font(.system(.caption, weight: .black)).foregroundStyle(ForgeInk.dust)
                     Spacer()
-                }                 else {
+                } else {
                     ScrollView {
                         VStack(spacing: 8) {
                             ForEach(model.hits) { p in
@@ -272,7 +272,7 @@ struct AssignPlateView: View {
                     Task {
                         try? await IronFactory.logPlate().run(packet: packet, grams: grams, slot: slot, day: day)
                         withAnimation(.spring(response: 0.3, dampingFraction: 0.45)) { slam = "LOGGED" }
-                        coordinator.tab = .eaten
+                        coordinator.slam(to: .eaten)
                     }
                 } label: {
                     Text("LOG SET")
@@ -288,7 +288,7 @@ struct AssignPlateView: View {
                     Task {
                         try? await IronFactory.planPlate().run(packet: packet, grams: grams, slot: slot, day: day)
                         slam = "PLANNED"
-                        coordinator.tab = .plan
+                        coordinator.slam(to: .plan)
                     }
                 }
                 .foregroundStyle(ForgeInk.ember)
@@ -296,7 +296,7 @@ struct AssignPlateView: View {
                     Task {
                         try? await IronFactory.stashWanted().run(packet: packet)
                         slam = "TAGGED"
-                        coordinator.tab = .wish
+                        coordinator.slam(to: .wish)
                     }
                 }
                 .foregroundStyle(ForgeInk.dust)
@@ -365,7 +365,7 @@ struct WantedRackView: View {
                 Button { coordinator.open(.catalog) } label: { Image(systemName: "plus").foregroundStyle(ForgeInk.ember) }
             }
         }
-        .task { await model.refresh() }
+        .task(id: coordinator.rackTick) { await model.refresh() }
     }
 }
 
@@ -391,7 +391,12 @@ struct WantedDetailView: View {
                             .contentShape(Rectangle())
                     }
                     .buttonStyle(.plain)
-                    Button("DROP TAG") { Task { try? await IronFactory.plates.dropWanted(id) } }
+                    Button("DROP TAG") {
+                        Task {
+                            try? await IronFactory.plates.dropWanted(id)
+                            coordinator.slam(to: .wish)
+                        }
+                    }
                         .foregroundStyle(ForgeInk.ember)
                     Spacer()
                 }

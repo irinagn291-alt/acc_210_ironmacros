@@ -17,7 +17,12 @@ enum IronRoute: Hashable {
 @Observable
 final class IronCoordinator {
     var tab: IronTab = .calories
-    var path: [IronRoute] = []
+    var caloriesPath: [IronRoute] = []
+    var eatenPath: [IronRoute] = []
+    var planPath: [IronRoute] = []
+    var wishPath: [IronRoute] = []
+    var morePath: [IronRoute] = []
+    var rackTick = 0
     var drillDone = UserDefaults.standard.bool(forKey: "iron.drill.done")
     var seedDay = Date()
     var seedSlot: PlateSlot = .mid
@@ -28,7 +33,25 @@ final class IronCoordinator {
     }
 
     func open(_ route: IronRoute) {
-        path.append(route)
+        switch tab {
+        case .calories: caloriesPath.append(route)
+        case .eaten: eatenPath.append(route)
+        case .plan: planPath.append(route)
+        case .wish: wishPath.append(route)
+        case .more: morePath.append(route)
+        }
+    }
+
+    func slam(to next: IronTab) {
+        switch tab {
+        case .calories: caloriesPath.removeAll()
+        case .eaten: eatenPath.removeAll()
+        case .plan: planPath.removeAll()
+        case .wish: wishPath.removeAll()
+        case .more: morePath.removeAll()
+        }
+        tab = next
+        rackTick += 1
     }
 }
 
@@ -39,11 +62,16 @@ struct IronRoot: View {
         Group {
             if coordinator.drillDone {
                 TabView(selection: $coordinator.tab) {
-                    stack { CaloriesForgeView() }.tabItem { Label("Calories", systemImage: "flame.fill") }.tag(IronTab.calories)
-                    stack { EatenRackView() }.tabItem { Label("Eaten", systemImage: "list.bullet.rectangle") }.tag(IronTab.eaten)
-                    stack { WeekPlatesView() }.tabItem { Label("Plan", systemImage: "circle.grid.3x3.fill") }.tag(IronTab.plan)
-                    stack { WantedRackView() }.tabItem { Label("Wish", systemImage: "tag.fill") }.tag(IronTab.wish)
-                    stack { MoreForgeView() }.tabItem { Label("More", systemImage: "slider.horizontal.3") }.tag(IronTab.more)
+                    stack(path: $coordinator.caloriesPath) { CaloriesForgeView() }
+                        .tabItem { Label("Calories", systemImage: "flame.fill") }.tag(IronTab.calories)
+                    stack(path: $coordinator.eatenPath) { EatenRackView() }
+                        .tabItem { Label("Eaten", systemImage: "list.bullet.rectangle") }.tag(IronTab.eaten)
+                    stack(path: $coordinator.planPath) { WeekPlatesView() }
+                        .tabItem { Label("Plan", systemImage: "circle.grid.3x3.fill") }.tag(IronTab.plan)
+                    stack(path: $coordinator.wishPath) { WantedRackView() }
+                        .tabItem { Label("Wish", systemImage: "tag.fill") }.tag(IronTab.wish)
+                    stack(path: $coordinator.morePath) { MoreForgeView() }
+                        .tabItem { Label("More", systemImage: "slider.horizontal.3") }.tag(IronTab.more)
                 }
                 .tint(ForgeInk.ember)
             } else {
@@ -77,8 +105,8 @@ struct IronRoot: View {
         #endif
     }
 
-    private func stack<V: View>(@ViewBuilder root: () -> V) -> some View {
-        NavigationStack(path: $coordinator.path) {
+    private func stack<V: View>(path: Binding<[IronRoute]>, @ViewBuilder root: () -> V) -> some View {
+        NavigationStack(path: path) {
             root()
                 .navigationDestination(for: IronRoute.self) { route in
                     switch route {

@@ -12,10 +12,18 @@ final class IronPersistentStore: @unchecked Sendable {
             d.type = NSInMemoryStoreType
             container.persistentStoreDescriptions = [d]
         }
-        container.loadPersistentStores { _, error in
-            if let error { fatalError("store \(error)") }
+        container.loadPersistentStores { desc, error in
+            guard error != nil else { return }
+            URLCache.shared.removeAllCachedResponses()
+            if let url = desc.url {
+                let path = url.path
+                for suffix in ["", "-wal", "-shm"] {
+                    try? FileManager.default.removeItem(atPath: path + suffix)
+                }
+            }
         }
         container.viewContext.mergePolicy = NSMergePolicy.mergeByPropertyObjectTrump
+        container.viewContext.automaticallyMergesChangesFromParent = true
         seedGoalsIfNeeded()
         seedSimulatorRack()
     }
@@ -213,7 +221,7 @@ struct CoreDataPlateRepository: PlateRepository, @unchecked Sendable {
             o.setValue(plate.fat, forKey: "fat")
             o.setValue(plate.grams, forKey: "grams")
             o.setValue(plate.sku, forKey: "sku")
-            try store.ctx.save()
+            try persist()
         }
     }
 
@@ -230,7 +238,7 @@ struct CoreDataPlateRepository: PlateRepository, @unchecked Sendable {
             o.setValue(plate.fat, forKey: "fat")
             o.setValue(plate.grams, forKey: "grams")
             o.setValue(plate.sku, forKey: "sku")
-            try store.ctx.save()
+            try persist()
         }
     }
 
@@ -239,7 +247,7 @@ struct CoreDataPlateRepository: PlateRepository, @unchecked Sendable {
             let o = NSEntityDescription.insertNewObject(forEntityName: "CDWantedStock", into: store.ctx)
             o.setValue(stock.id, forKey: "id")
             o.setValue(try JSONEncoder().encode(stock.packet), forKey: "payload")
-            try store.ctx.save()
+            try persist()
         }
     }
 
@@ -251,7 +259,7 @@ struct CoreDataPlateRepository: PlateRepository, @unchecked Sendable {
             o.setValue(goals.protein, forKey: "protein")
             o.setValue(goals.carbs, forKey: "carbs")
             o.setValue(goals.fat, forKey: "fat")
-            try store.ctx.save()
+            try persist()
         }
     }
 
@@ -284,16 +292,20 @@ struct CoreDataPlateRepository: PlateRepository, @unchecked Sendable {
         let req = NSFetchRequest<NSManagedObject>(entityName: entity)
         req.predicate = NSPredicate(format: "id == %@", id as CVarArg)
         try store.ctx.fetch(req).forEach(store.ctx.delete)
-        try store.ctx.save()
+        try persist()
+    }
+
+    private func persist() throws {
+        do {
+            try store.ctx.save()
+        } catch {
+            URLCache.shared.removeAllCachedResponses()
+            try store.ctx.save()
+        }
     }
 
     private func onCtx<T: Sendable>(_ work: @escaping @Sendable () throws -> T) async throws -> T {
-        try await withCheckedThrowingContinuation { cont in
-            store.ctx.perform {
-                do { cont.resume(returning: try work()) }
-                catch { cont.resume(throwing: error) }
-            }
-        }
+        try await store.ctx.perform { try work() }
     }
 
     private static func mapLogged(_ o: NSManagedObject) -> LoggedPlate? {

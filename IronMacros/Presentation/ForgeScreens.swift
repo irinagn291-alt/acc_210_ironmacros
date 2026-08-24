@@ -122,7 +122,7 @@ struct CaloriesForgeView: View {
                 Button { coordinator.open(.scanner) } label: { Image(systemName: "barcode.viewfinder").foregroundStyle(ForgeInk.ember) }
             }
         }
-        .task { await model.refresh() }
+        .task(id: coordinator.rackTick) { await model.refresh() }
     }
 }
 
@@ -205,7 +205,7 @@ struct EatenRackView: View {
                 Button { coordinator.open(.catalog) } label: { Image(systemName: "plus").foregroundStyle(ForgeInk.ember) }
             }
         }
-        .task { await model.refresh() }
+        .task(id: coordinator.rackTick) { await model.refresh() }
     }
 }
 
@@ -293,6 +293,6 @@ struct DayPlatesView: View {
         }
         .navigationTitle(IronDayKey.label(dayKey))
         .navigationBarTitleDisplayMode(.inline)
-        .task { await model.load(dayKey) }
+        .task(id: coordinator.rackTick) { await model.load(dayKey) }
     }
 }
